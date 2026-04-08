@@ -4,3 +4,21 @@ source aria/bin/activate
 "/Users/meevenayet/Documents/Projects/ARIA/aria/bin/python" -m pip install
 
 "/Users/meevenayet/Documents/Projects/ARIA/aria/bin/python" "/Users/meevenayet/Documents/Projects/ARIA/main.py"
+
+## Setting up local git repo
+git init 
+git branch -M main
+
+## add to stage 
+git add . 
+
+## commit 
+
+git commit -m "first commit"
+
+## add remote origin location 
+git remote add origin <link>
+
+## push to remote origin
+git push -u origin main
+
