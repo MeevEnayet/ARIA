@@ -1,0 +1,6 @@
+python3 -m venv aria
+source aria/bin/activate
+
+"/Users/meevenayet/Documents/Projects/ARIA/aria/bin/python" -m pip install
+
+"/Users/meevenayet/Documents/Projects/ARIA/aria/bin/python" "/Users/meevenayet/Documents/Projects/ARIA/main.py"
